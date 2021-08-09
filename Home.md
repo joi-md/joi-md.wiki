@@ -54,32 +54,32 @@
 ## 2011-yo
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
-|合計時間|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t1/2011-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/a.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_a|
-|指輪|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t2/2011-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/b.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_b|
-|タイル|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t3/2011-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/c.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_c|
-|1 年生|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t4/2011-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/d.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_d|
-|チーズ|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t5/2011-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/e.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_e|
-|JOI 旗|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t6/2011-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/f.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_f|
+|合計時間 (Total Time)|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t1/2011-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/a.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_a|
+|指輪 (Ring)|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t2/2011-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/b.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_b|
+|タイル (Tile)|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t3/2011-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/c.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_c|
+|1 年生 (A First Grader)|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t4/2011-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/d.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_d|
+|チーズ (Cheese)|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t5/2011-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/e.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_e|
+|JOI 旗 (JOI Flag)|https://www.ioi-jp.org/joi/2010/2011-yo-prob_and_sol/2011-yo-t6/2011-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2011-yo/f.md|https://atcoder.jp/contests/joi2011yo/tasks/joi2011yo_f|
 
 ## 2012-yo
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
-|ランチ|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t1/2012-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/a.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_a|
-|サッカー|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t2/2012-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/b.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_b|
-|最高のピザ|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t3/2012-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/c.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_c|
-|パスタ|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t4/2012-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/d.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_d|
-|イルミネーション|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t5/2012-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/e.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_e|
-|ジグザグ数|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t6/2012-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/f.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_f|
+|ランチ (Lunch)|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t1/2012-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/a.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_a|
+|サッカー (Soccer)|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t2/2012-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/b.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_b|
+|最高のピザ (Best Pizza)|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t3/2012-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/c.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_c|
+|パスタ (Pasta)|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t4/2012-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/d.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_d|
+|イルミネーション (Illumination)|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t5/2012-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/e.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_e|
+|ジグザグ数 (Zig-Zag Numbers)|https://www.ioi-jp.org/joi/2011/2012-yo/2012-yo-t6/2012-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2012-yo/f.md|https://atcoder.jp/contests/joi2012yo/tasks/joi2012yo_f|
 
 ## 2013-yo
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
-|宿題|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t1/2013-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/a.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_a|
-|数当てゲーム|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t2/2013-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/b.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_b|
-|看板|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t3/2013-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/c.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_c|
-|暑い日々|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t4/2013-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/d.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_d|
-|魚の生息範囲|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t5/2013-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/e.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_e|
-|お土産購入計画|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t6/2013-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/f.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_f|
+|宿題 (Homework)|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t1/2013-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/a.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_a|
+|数当てゲーム (Unique Number)|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t2/2013-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/b.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_b|
+|看板 (Signboard)|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t3/2013-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/c.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_c|
+|暑い日々 (Hot days)|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t4/2013-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/d.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_d|
+|魚の生息範囲 (Fish)|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t5/2013-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/e.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_e|
+|お土産購入計画 (Gifts)|https://www.ioi-jp.org/joi/2012/2013-yo/2013-yo-t6/2013-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2013-yo/f.md|https://atcoder.jp/contests/joi2013yo/tasks/joi2013yo_f|
 
 ## 2014-yo
 |問題名|JOI|md|AtCoder|
