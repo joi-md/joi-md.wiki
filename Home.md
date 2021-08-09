@@ -118,6 +118,33 @@
 |-|-|-|-|
 |バブルソート (Bubble Sort)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/e.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho5|
 
+## 2018-ho
+|問題名|JOI|md|AtCoder|
+|-|-|-|-|
+|ストーブ (Stove)|https://www.ioi-jp.org/joi/2017/2018-ho/2018-ho-t1.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2018-ho/a.md|https://atcoder.jp/contests/joi2018ho/tasks/joi2018ho_a|
+|美術展 (Art Exhibition)|https://www.ioi-jp.org/joi/2017/2018-ho/2018-ho-t2.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2018-ho/b.md|https://atcoder.jp/contests/joi2018ho/tasks/joi2018ho_b|
+|団子職人 (Dango Maker)|https://www.ioi-jp.org/joi/2017/2018-ho/2018-ho-t3.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2018-ho/c.md|https://atcoder.jp/contests/joi2018ho/tasks/joi2018ho_c|
+|定期券 (Commuter Pass)|https://www.ioi-jp.org/joi/2017/2018-ho/2018-ho-t4.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2018-ho/d.md|https://atcoder.jp/contests/joi2018ho/tasks/joi2018ho_d|
+|毒蛇の脱走 (Snake Escaping)|https://www.ioi-jp.org/joi/2017/2018-ho/2018-ho-t5.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2018-ho/e.md|https://atcoder.jp/contests/joi2018ho/tasks/joi2018ho_e|
+
+## 2019-ho
+|問題名|JOI|md|AtCoder|
+|-|-|-|-|
+|勇者ビ太郎 (Bitaro the Brave)|https://www.ioi-jp.org/joi/2018/2019-ho/2019-ho-t1.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2019-ho/a.md|https://atcoder.jp/contests/joi2019ho/tasks/joi2019ho_a|
+|展覧会 (Exhibition)|https://www.ioi-jp.org/joi/2018/2019-ho/2019-ho-t2.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2019-ho/b.md|https://atcoder.jp/contests/joi2019ho/tasks/joi2019ho_b|
+|たのしいたのしいたのしい家庭菜園 (Growing Vegetables is Fun 3)|https://www.ioi-jp.org/joi/2018/2019-ho/2019-ho-t3.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2019-ho/c.md|https://atcoder.jp/contests/joi2019ho/tasks/joi2019ho_c|
+|コイン集め (Coin Collecting)|https://www.ioi-jp.org/joi/2018/2019-ho/2019-ho-t4.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2019-ho/d.md|https://atcoder.jp/contests/joi2019ho/tasks/joi2019ho_d|
+|珍しい都市 (Unique Cities)|https://www.ioi-jp.org/joi/2018/2019-ho/2019-ho-t5.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2019-ho/e.md|https://atcoder.jp/contests/joi2019ho/tasks/joi2019ho_e|
+
+## 2020-ho
+|問題名|JOI|md|AtCoder|
+|-|-|-|-|
+|長いだけのネクタイ (Just Long Neckties)|https://www.ioi-jp.org/joi/2019/2020-ho/2020-ho-t1.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2020-ho/a.md|https://atcoder.jp/contests/joi2020ho/tasks/joi2020ho_a|
+|JJOOII 2 (JJOOII 2)|https://www.ioi-jp.org/joi/2019/2020-ho/2020-ho-t2.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2020-ho/b.md|https://atcoder.jp/contests/joi2020ho/tasks/joi2020ho_b|
+|スタンプラリー 3 (Collecting Stamps 3)|https://www.ioi-jp.org/joi/2019/2020-ho/2020-ho-t3.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2020-ho/c.md|https://atcoder.jp/contests/joi2020ho/tasks/joi2020ho_c|
+|オリンピックバス (Olympic Bus)|https://www.ioi-jp.org/joi/2019/2020-ho/2020-ho-t4.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2020-ho/d.md|https://atcoder.jp/contests/joi2020ho/tasks/joi2020ho_d|
+|火事 (Fire)|https://www.ioi-jp.org/joi/2019/2020-ho/2020-ho-t5.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2020-ho/e.md|https://atcoder.jp/contests/joi2020ho/tasks/joi2020ho_e|
+
 ## 2021-ho
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
