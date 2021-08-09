@@ -118,6 +118,33 @@
 |-|-|-|-|
 |バブルソート (Bubble Sort)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/e.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho5|
 
+## 2014-ho
+|問題名|JOI|md|AtCoder|
+|-|-|-|-|
+|JOI 紋章（JOI Emblem）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/a.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho1|
+|IOI 饅頭（IOI Manju）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/b.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho2|
+|バームクーヘン（Baumkuchen）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/c.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho3|
+|フクロモモンガ （Sugar Glider）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/d.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho4|
+|切り取り線 （Cutting）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/e.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho5|
+
+## 2015-ho
+|問題名|JOI|md|AtCoder|
+|-|-|-|-|
+|鉄道旅行 (Railroad Trip)|https://www.ioi-jp.org/joi/2014/2015-ho/2015-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2015-ho/a.md|https://atcoder.jp/contests/joi2015ho/tasks/joi2015ho_a|
+|ケーキの切り分け２ (Cake 2)|https://www.ioi-jp.org/joi/2014/2015-ho/2015-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2015-ho/b.md|https://atcoder.jp/contests/joi2015ho/tasks/joi2015ho_b|
+|JOI 公園 (JOI Park)|https://www.ioi-jp.org/joi/2014/2015-ho/2015-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2015-ho/c.md|https://atcoder.jp/contests/joi2015ho/tasks/joi2015ho_c|
+|舞踏会 (Ball)|https://www.ioi-jp.org/joi/2014/2015-ho/2015-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2015-ho/d.md|https://atcoder.jp/contests/joi2015ho/tasks/joi2015ho_d|
+|城壁 (Rampart)|https://www.ioi-jp.org/joi/2014/2015-ho/2015-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2015-ho/e.md|https://atcoder.jp/contests/joi2015ho/tasks/joi2015ho_e|
+
+## 2016-ho
+|問題名|JOI|md|AtCoder|
+|-|-|-|-|
+|オレンジの出荷 (Oranges)|https://www.ioi-jp.org/joi/2015/2016-ho/2016-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2016-ho/a.md|https://atcoder.jp/contests/joi2016ho/tasks/joi2016ho_a|
+|スタンプラリー 2 (Collecting Stamps 2)|https://www.ioi-jp.org/joi/2015/2016-ho/2016-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2016-ho/b.md|https://atcoder.jp/contests/joi2016ho/tasks/joi2016ho_b|
+|鉄道運賃 (Train Fare)|https://www.ioi-jp.org/joi/2015/2016-ho/2016-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2016-ho/c.md|https://atcoder.jp/contests/joi2016ho/tasks/joi2016ho_c|
+|縄張り (Territory)|https://www.ioi-jp.org/joi/2015/2016-ho/2016-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2016-ho/d.md|https://atcoder.jp/contests/joi2016ho/tasks/joi2016ho_d|
+|断層 (Geologic Fault)|https://www.ioi-jp.org/joi/2015/2016-ho/2016-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2016-ho/e.md|https://atcoder.jp/contests/joi2016ho/tasks/joi2016ho_e|
+
 ## 2018-ho
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
