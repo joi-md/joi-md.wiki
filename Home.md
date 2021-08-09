@@ -121,11 +121,11 @@
 ## 2014-ho
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
-|JOI 紋章（JOI Emblem）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/a.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho1|
-|IOI 饅頭（IOI Manju）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/b.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho2|
-|バームクーヘン（Baumkuchen）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/c.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho3|
-|フクロモモンガ （Sugar Glider）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/d.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho4|
-|切り取り線 （Cutting）|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/e.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho5|
+|JOI 紋章 (JOI Emblem)|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/a.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho1|
+|IOI 饅頭 (IOI Manju)|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/b.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho2|
+|バームクーヘン (Baumkuchen)|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/c.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho3|
+|フクロモモンガ (Sugar Glider)|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/d.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho4|
+|切り取り線 (Cutting)|https://www.ioi-jp.org/joi/2013/2014-ho/2014-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2014-ho/e.md|https://atcoder.jp/contests/joi2014ho/tasks/joi2014ho5|
 
 ## 2015-ho
 |問題名|JOI|md|AtCoder|
