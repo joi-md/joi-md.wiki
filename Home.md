@@ -1,7 +1,7 @@
 ## 2013-ho
 |問題名|JOI|md|AtCoder|備考|
 |-|-|-|-|-|
-|平均点 (Average Score)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/e.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho5||
+|バブルソート (Bubble Sort)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/e.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho5||
 
 ## 2014-yo
 |問題名|JOI|md|AtCoder|備考|
