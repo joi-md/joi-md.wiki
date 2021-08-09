@@ -1,3 +1,23 @@
+## 2014-yo
+|問題名|JOI|md|AtCoder|備考|
+|-|-|-|-|-|
+|平均点 (Average Score)|https://www.ioi-jp.org/joi/2013/2014-yo/2014-yo-t1/2014-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2014-yo/a.md|https://atcoder.jp/contests/joi2014yo/tasks/joi2014yo_a||
+|投票 (Vote)|https://www.ioi-jp.org/joi/2013/2014-yo/2014-yo-t2/2014-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2014-yo/b.md|https://atcoder.jp/contests/joi2014yo/tasks/joi2014yo_b||
+|超都観光 (Super Metropolis)|https://www.ioi-jp.org/joi/2013/2014-yo/2014-yo-t3/2014-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2014-yo/c.md|https://atcoder.jp/contests/joi2014yo/tasks/joi2014yo_c||
+|部活のスケジュール表 (Schedule)|https://www.ioi-jp.org/joi/2013/2014-yo/2014-yo-t4/2014-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2014-yo/d.md|https://atcoder.jp/contests/joi2014yo/tasks/joi2014yo_d||
+|タクシー (Taxis)|https://www.ioi-jp.org/joi/2013/2014-yo/2014-yo-t5/2014-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2014-yo/e.md|https://atcoder.jp/contests/joi2014yo/tasks/joi2014yo_e||
+|小籠包 (Xiao Long Bao)|https://www.ioi-jp.org/joi/2013/2014-yo/2014-yo-t6/2014-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2014-yo/f.md|https://atcoder.jp/contests/joi2014yo/tasks/joi2014yo_f||
+
+## 2015-yo
+|問題名|JOI|md|AtCoder|備考|
+|-|-|-|-|-|
+|水道料金 (Water Rate)|https://www.ioi-jp.org/joi/2014/2015-yo/2015-yo-t1/2015-yo-t1.html|https://github.com/Pro-ktmr/joi-md/blob/main/2015-yo/a.md|https://atcoder.jp/contests/joi2015yo/tasks/joi2015yo_a||
+|クリスマスパーティー (Christmas Party)|https://www.ioi-jp.org/joi/2014/2015-yo/2015-yo-t2/2015-yo-t2.html|https://github.com/Pro-ktmr/joi-md/blob/main/2015-yo/b.md|https://atcoder.jp/contests/joi2015yo/tasks/joi2015yo_b||
+|気象予報士 (Weather Forecaster)|https://www.ioi-jp.org/joi/2014/2015-yo/2015-yo-t3/2015-yo-t3.html|https://github.com/Pro-ktmr/joi-md/blob/main/2015-yo/c.md|https://atcoder.jp/contests/joi2015yo/tasks/joi2015yo_c||
+|シルクロード (Silk Road)|https://www.ioi-jp.org/joi/2014/2015-yo/2015-yo-t4/2015-yo-t4.html|https://github.com/Pro-ktmr/joi-md/blob/main/2015-yo/d.md|https://atcoder.jp/contests/joi2015yo/tasks/joi2015yo_d||
+|砂の城 (Sandcastle)|https://www.ioi-jp.org/joi/2014/2015-yo/2015-yo-t5/2015-yo-t5.html|https://github.com/Pro-ktmr/joi-md/blob/main/2015-yo/e.md|https://atcoder.jp/contests/joi2015yo/tasks/joi2015yo_e||
+|財宝 (Treasures)|https://www.ioi-jp.org/joi/2014/2015-yo/2015-yo-t6/2015-yo-t6.html|https://github.com/Pro-ktmr/joi-md/blob/main/2015-yo/f.md|https://atcoder.jp/contests/joi2015yo/tasks/joi2015yo_f||
+
 ## 2016-yo
 |問題名|JOI|md|AtCoder|備考|
 |-|-|-|-|-|
