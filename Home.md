@@ -116,6 +116,10 @@
 ## 2013-ho
 |問題名|JOI|md|AtCoder|
 |-|-|-|-|
+|電飾 (Illumination)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/a.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho1|
+|IOI 列車で行こう (Take the 'IOI' train)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/b.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho2|
+|現代的な屋敷 (Modern Mansion)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/c.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho3|
+|JOIOI の塔 (Tower of JOIOI)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/d.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho4|
 |バブルソート (Bubble Sort)|https://www.ioi-jp.org/joi/2012/2013-ho/2013-ho.pdf|https://github.com/Pro-ktmr/joi-md/blob/main/2013-ho/e.md|https://atcoder.jp/contests/joi2013ho/tasks/joi2013ho5|
 
 ## 2014-ho
